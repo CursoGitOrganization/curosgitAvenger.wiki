@@ -1,6 +1,6 @@
 # [Home](home)
 
 
-1. [About](About)
+1. # [About](About)
 
-# [Contact](Contact)
+2. # [Contact](Contact)
